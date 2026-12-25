@@ -34,3 +34,5 @@ the harness max-buy cap, the exposure cap and the per-mint total, with a
 
 Dev-window result (grade-local, process driver): net +0.644 SOL, max drawdown
 4.79%, 97 fills across 34 mints.
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899
